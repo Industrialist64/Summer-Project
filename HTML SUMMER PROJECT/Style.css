@@ -1,0 +1,29 @@
+*, *::before, *::after {
+	box-sizing: border-box;
+}
+.rightMovingBar{
+	animation: rightMovement linear 8s infinite;
+}
+
+ @keyframes rightMovement {
+	0% {
+		transform: translateX(-28%)
+	}
+	100% {
+		transform: translateX(104%)
+	}
+}
+.topCaption {
+	border:0
+	margin: 0;
+	padding: 0;
+}
+.topGreyBar {
+	padding: 1px 10px;
+	background-color: #CDD7D9;
+}
+
+h1 span{
+	text-align: center;
+	margin-bottom: 10px;
+}
